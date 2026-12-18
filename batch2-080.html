@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Booking · Local student demo</title>
+    <link rel="stylesheet" href="booking.css" />
+    <script defer src="booking.js"></script>
+  </head>
+  <body>
+    <main>
+      <div
+        style="
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          max-width: 1258px;
+          width: 94%;
+          margin: 24px auto;
+        "
+      >
+        <a href="index.html"
+          ><img alt="Cal.com" width="88" src="assets/logo.svg" /></a
+        ><button class="black" id="mybook">My bookings</button>
+      </div>
+      <div class="desktop" id="book">
+        <div class="bar">
+          <img width="13" src="assets/brand-apple.svg" alt="Apple" /><b
+            >Safari</b
+          >
+          File　 Edit　 View　 History　 Bookmarks　 Window　 Help
+          <span
+            >Cal Design review in 5m　 <img src="assets/tray.png" alt="" />　Mon
+            2 Nov 9:55</span
+          >
+        </div>
+        <div class="browser">
+          <div class="toolbar">
+            <span class="lights"></span> ◫　〈　〉
+            <div class="url">
+              <img src="assets/cal-icon.svg" alt="" />♙ cal.com/rick
+            </div>
+            ⤴　＋　❐
+          </div>
+          <div class="booking">
+            <aside>
+              <img width="24" height="24" src="assets/rickastley.png" alt="" />
+              <p>Rick Astley</p>
+              <h3>Get Rickrolled</h3>
+              <p>
+                Pick a time for a demo call. Try different meeting lengths and
+                see which slots are available.
+              </p>
+              <div id="duration"></div>
+              <p>▣　Cal Video</p>
+              <button id="tz">◎　Europe/London ﹀</button>
+            </aside>
+            <div class="calendar">
+              <div class="line">
+                <strong id="month"></strong
+                ><button id="prev" aria-label="Previous month">‹</button
+                ><button id="next" aria-label="Next month">›</button>
+              </div>
+              <div id="grid"></div>
+            </div>
+            <div class="slots">
+              <div class="line">
+                <strong id="date"></strong>
+                <div id="format"></div>
+              </div>
+              <div id="hours"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p style="text-align: center; padding: 16px">
+        Student demo · Local bookings only ·
+        <a href="index.html">Back to home</a>
+      </p>
+    </main>
+    <dialog aria-labelledby="title">
+      <button class="close" aria-label="Close">×</button>
+      <h3 id="title"></h3>
+      <div id="content"></div>
+    </dialog>
+  </body>
+</html>
