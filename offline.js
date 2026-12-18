@@ -1,0 +1,1 @@
+/* No analytics in this offline study. */
